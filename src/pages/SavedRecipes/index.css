@@ -1,0 +1,42 @@
+.saved-container {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  padding: 40px;
+}
+
+.saved-heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.saved-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.empty-text {
+  text-align: center;
+  font-size: 22px;
+  color: #666;
+}
+.saved-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+.empty-state {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.empty-state h2 {
+  color: #333;
+}
+
+.empty-state p {
+  color: #666;
+}
