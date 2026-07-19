@@ -2,6 +2,14 @@
 
 A responsive React application that allows users to browse a party menu, search and filter food items, view food details, and save their favorite recipes.
 
+## 🌐 Live Demo
+
+https://party-menu-app-cai8.vercel.app
+
+## 📂 GitHub Repository
+
+https://github.com/VeldandiRakesh/party-menu-app
+
 ## 🚀 Features
 
 - User Authentication (Sign In)
@@ -24,39 +32,12 @@ A responsive React application that allows users to browse a party menu, search 
 - CSS3
 - Local Storage
 
-## 📂 Project Structure
-
-```
-src/
-│── components/
-│   ├── Navbar
-│   ├── FoodCard
-│
-│── pages/
-│   ├── SignIn
-│   ├── Menu
-│   ├── FoodDetails
-│   ├── SavedRecipes
-│
-│── data/
-│   └── menuData.js
-│
-│── App.jsx
-│── main.jsx
-```
-
 ## ⚙️ Installation
 
 Clone the repository
 
 ```bash
-git clone <repository-url>
-```
-
-Move into the project folder
-
-```bash
-cd party-menu-app
+git clone https://github.com/VeldandiRakesh/party-menu-app.git
 ```
 
 Install dependencies
@@ -65,35 +46,16 @@ Install dependencies
 npm install
 ```
 
-Run the development server
+Run the project
 
 ```bash
 npm run dev
 ```
 
-Build for production
+Build the project
 
 ```bash
 npm run build
-```
-
-## 📸 Screenshots
-
-Add screenshots of:
-
-- Sign In Page
-- Menu Page
-- Food Details Page
-- Saved Recipes Page
-
-## 🌐 Live Demo
-
-Add your deployed project link here.
-
-Example:
-
-```
-https://your-project.vercel.app
 ```
 
 ## 👨‍💻 Author
