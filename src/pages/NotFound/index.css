@@ -1,0 +1,82 @@
+.notfound-container {
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.notfound-card {
+  background: #1e293b;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 18px;
+  padding: 50px 35px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.notfound-emoji {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.notfound-code {
+  color: #f97316;
+  font-size: 90px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.notfound-title {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.notfound-text {
+  color: #94a3b8;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.home-button {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-button:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .notfound-card {
+    padding: 35px 20px;
+  }
+
+  .notfound-code {
+    font-size: 70px;
+  }
+
+  .notfound-title {
+    font-size: 26px;
+  }
+
+  .notfound-text {
+    font-size: 15px;
+  }
+
+  .home-button {
+    width: 100%;
+  }
+}

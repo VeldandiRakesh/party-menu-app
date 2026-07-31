@@ -17,24 +17,41 @@ function Navbar() {
       setUser(storedUser);
     }
 
-    const savedRecipes =
-      JSON.parse(
-        localStorage.getItem("party_menu_saved_recipes")
-      ) || [];
+    const updateSavedCount = () => {
+      const recipes =
+        JSON.parse(
+          localStorage.getItem("party_menu_saved_recipes")
+        ) || [];
 
-    setSavedCount(savedRecipes.length);
+      setSavedCount(recipes.length);
+    };
+
+    updateSavedCount();
+
+    window.addEventListener(
+      "savedRecipesUpdated",
+      updateSavedCount
+    );
+
+    return () => {
+      window.removeEventListener(
+        "savedRecipesUpdated",
+        updateSavedCount
+      );
+    };
   }, []);
 
   const handleLogout = () => {
     localStorage.removeItem("party_menu_token");
     localStorage.removeItem("party_menu_user");
+    localStorage.removeItem("party_menu_saved_recipes");
 
     navigate("/signin");
   };
 
   return (
     <nav className="navbar">
-      <div>
+      <div className="navbar-left">
         <h2 className="logo">🍽️ Party Menu</h2>
 
         {user && (
@@ -45,10 +62,12 @@ function Navbar() {
       </div>
 
       <div className="nav-links">
-        <NavLink to="/">Home</NavLink>
+        <NavLink to="/">
+          🏠 Home
+        </NavLink>
 
         <NavLink to="/saved-recipes">
-          Saved Recipes ({savedCount})
+          ❤️ Saved ({savedCount})
         </NavLink>
 
         <button

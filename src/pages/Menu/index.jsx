@@ -30,12 +30,21 @@ function Menu() {
       <Navbar />
 
       <div className="menu-container">
-        <h1 className="menu-heading">Party Menu</h1>
+
+        <div className="menu-header">
+          <h1 className="menu-heading">
+            🍽️ Party Menu
+          </h1>
+
+          <p className="menu-subtitle">
+            Choose your favourite dishes for the perfect party.
+          </p>
+        </div>
 
         <div className="filters">
 
-          {/* Category Filters */}
           <div className="chips">
+
             <button
               className={category === "all" ? "active" : ""}
               onClick={() => setCategory("all")}
@@ -54,7 +63,7 @@ function Menu() {
               className={category === "main" ? "active" : ""}
               onClick={() => setCategory("main")}
             >
-              Main
+              Main Course
             </button>
 
             <button
@@ -70,10 +79,11 @@ function Menu() {
             >
               Dessert
             </button>
+
           </div>
 
-          {/* Diet Filters */}
           <div className="chips">
+
             <button
               className={diet === "all" ? "active" : ""}
               onClick={() => setDiet("all")}
@@ -85,42 +95,47 @@ function Menu() {
               className={diet === "veg" ? "active" : ""}
               onClick={() => setDiet("veg")}
             >
-              Veg
+              🥗 Veg
             </button>
 
             <button
               className={diet === "nonveg" ? "active" : ""}
               onClick={() => setDiet("nonveg")}
             >
-              Non-Veg
+              🍗 Non-Veg
             </button>
+
           </div>
 
-          {/* Search */}
           <input
             type="text"
-            placeholder="Search food..."
+            placeholder="🔍 Search your favourite food..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
+
         </div>
 
-        <p className="items-count">
-          {filteredItems.length} items found
-        </p>
+        <div className="items-count">
+          🍴 {filteredItems.length} Dishes Available
+        </div>
 
         {filteredItems.length === 0 ? (
           <div className="empty-state">
-            <h2>No dishes found</h2>
-            <p>Try different filters.</p>
+            <h2>😔 No Dishes Found</h2>
+            <p>Try another search or change filters.</p>
           </div>
         ) : (
           <div className="food-list">
             {filteredItems.map((item) => (
-              <FoodCard key={item.id} item={item} />
+              <FoodCard
+                key={item.id}
+                item={item}
+              />
             ))}
           </div>
         )}
+
       </div>
     </>
   );
